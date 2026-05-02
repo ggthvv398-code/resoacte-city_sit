@@ -1,1 +1,196 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>Respacte City</title>
 
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #020617, #0c4a6e);
+    color: white;
+    text-align: center;
+}
+
+/* Banner */
+.banner {
+    width: 100%;
+    height: 240px;
+    background: url('https://cdn.discordapp.com/attachments/1500131986201903245/1500238989410435122/file_00000000bac471fd962a6363593d8987.webp?ex=69f7b5f0&is=69f66470&hm=7cb81510f9acd34ad31f6664d4451ddfa62c4dc96eed00053630815b634717e2&') no-repeat center;
+    background-size: cover;
+    border-bottom: 3px solid #0ea5e9;
+    box-shadow: 0 0 30px #0ea5e9;
+}
+
+/* Logo */
+.logo {
+    margin-top: -70px;
+}
+
+.logo img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #38bdf8;
+    background: white;
+    box-shadow: 0 0 25px #38bdf8;
+}
+
+h1 {
+    margin-top: 15px;
+    font-size: 38px;
+    color: #38bdf8;
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px;
+    background: #0ea5e9;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 15px #0ea5e9;
+}
+
+.btn:hover {
+    background: #38bdf8;
+    transform: scale(1.1);
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+}
+
+.popup-content {
+    background: #020617;
+    margin: 8% auto;
+    padding: 20px;
+    width: 85%;
+    max-height: 70vh;
+    overflow-y: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #0ea5e9;
+    text-align: right;
+}
+
+.close {
+    float: left;
+    cursor: pointer;
+    font-size: 22px;
+}
+</style>
+
+</head>
+<body>
+
+<div class="banner"></div>
+
+<div class="logo">
+    <img src="https://cdn.discordapp.com/attachments/1500131986201903245/1500238988236161034/1777729660661.png?ex=69f7b5ef&is=69f6646f&hm=e47d16450e48ad1c88fdc0fd715e8b2af80336a3843afd9cf3261d7ffcc99786&">
+</div>
+
+<a href="#" class="btn">By Dev Oussama</a>
+
+<h1>Respacte City</h1>
+<p>أفضل سيرفر RP في الجزائر 🔥</p>
+
+<!-- Buttons -->
+<a href="samp://127.0.0.1:7777" class="btn">🎮 دخول السيرفر</a>
+<a href="https://discord.gg/6jvANN4q5W" class="btn">💬 Discord</a>
+
+<!-- Buttons -->
+<div class="btn" onclick="openPopup('terms')">📜 مصطلحات المدينة</div>
+<div class="btn" onclick="openPopup('city')">⚖️ قوانين المدينة</div>
+<div class="btn" onclick="openPopup('gang')">🔫 قوانين القانڨ</div>
+<div class="btn" onclick="openPopup('faction')">🛡️ قوانين الفاكشن</div>
+
+<!-- 📜 مصطلحات -->
+<div id="terms" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup('terms')">❌</span>
+    <h2>📜 مصطلحات المدينة</h2>
+
+    <ul>
+      <li>المايك:الحنجرة</li>
+      <li>الشبكة:السلحفات</li>
+      <li>بان:عمرة</li>
+      <li>رستارت:اعصار</li>
+    </ul>
+
+  </div>
+</div>
+
+<!-- ⚖️ قوانين المدينة -->
+<div id="city" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup('city')">❌</span>
+    <h2>⚖️ قوانين المدينة</h2>
+
+    <ul>
+      <li>ممنوع السب والشتم</li>
+      <li>احترام الإدارة واجب</li>
+      <li>ممنوع الغش أو استغلال الثغرات</li>
+      <li>لازم RP يكون واقعي</li>
+    </ul>
+
+  </div>
+</div>
+
+<!-- 🔫 قوانين القانڨ -->
+<div id="gang" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup('gang')">❌</span>
+    <h2>🔫 قوانين القانڨ</h2>
+
+    <ul>
+      <li>ممنوع الهجوم بدون سبب RP</li>
+      <li>لازم إعلان حرب قبل الهجوم</li>
+      <li>احترام القوانين أثناء الحرب</li>
+      <li>ممنوع قتل العشوائي</li>
+    </ul>
+
+  </div>
+</div>
+
+<!-- 🛡️ قوانين الفاكشن -->
+<div id="faction" class="popup">
+  <div class="popup-content">
+    <span class="close" onclick="closePopup('faction')">❌</span>
+    <h2>🛡️ قوانين الفاكشن</h2>
+
+    <ul>
+      <li>احترام الرتب العليا</li>
+      <li>الالتزام بالأوامر</li>
+      <li>ممنوع الفساد</li>
+      <li>تمثيل RP احترافي</li>
+        <li>يرجى التفاعل على الاقل 3ساعات في يوم</li>
+        
+    </ul>
+
+  </div>
+</div>
+
+<script>
+function openPopup(id) {
+    document.getElementById(id).style.display = "block";
+}
+
+function closePopup(id) {
+    document.getElementById(id).style.display = "none";
+}
+</script>
+
+</body>
+</html>
